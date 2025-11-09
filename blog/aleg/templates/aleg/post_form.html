@@ -1,0 +1,12 @@
+{% extends 'aleg/base.html' %}
+{% block content %}
+  <h2 class="mb-4">Write a New Post</h2>
+  {# Include widget media (CKEditor JS/CSS) #}
+  {{ form.media }}
+
+  <form method="POST" enctype="multipart/form-data">
+    {% csrf_token %}
+    {{ form.as_p }}
+  <button class="btn btn-success" type="submit">Save</button>
+</form>
+{% endblock %}

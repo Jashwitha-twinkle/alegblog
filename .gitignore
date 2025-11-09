@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# Environments
+env/
+venv/
+.venv/
+ENV/
+.env
+
+# Ide and editors
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Django stuff:
+*.log
+*.pot
+*.pyc
+local_settings.py
+/db.sqlite3
+db.sqlite3
+/media/
+/media/*
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Pytest
+.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
